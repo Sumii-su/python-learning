@@ -1,0 +1,1 @@
+    mcp.run(transport="stdio")  -c "f=open('server.py','w',encoding='utf-8'); f.write('from mcp.server.fastmcp import FastMCP\nmcp = FastMCP(\"Demo\")\n\n@mcp.tool()\ndef add(a: int, b: int) -> int:\n    return a + b\n\nif __name__ == \"__main__\":\n    mcp.run(transport=\"stdio\")\n'); f.close(); print('done')"
