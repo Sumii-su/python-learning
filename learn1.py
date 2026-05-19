@@ -1,3 +1,4 @@
+# Python 学习笔记 —— 模块练习
 from mcp.server import Server
 from mcp.server.stdio import stdio_server
 
